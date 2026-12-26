@@ -18,7 +18,7 @@
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-server-dom-webpack": "^19.2.8",
-    "vinext": "^0.2.1"
+    "vinext": "^1.4.9"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.54.2",
